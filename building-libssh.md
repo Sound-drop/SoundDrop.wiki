@@ -26,3 +26,6 @@ LIBSSH_INCLUDE_DIR = $(LIBRARY_SRC)/libssh/include
 ```
 Add each to INCLUDES and STATIC_LIBS, respectively.
 Seen here: https://github.com/Sound-drop/SoundDrop/blob/master/Makefile
+
+
+The libssh library setup is riddled with linker errors when trying to initially compile since it requires a very specific preexisting development environment which is not well documented in the library source and online materials.
