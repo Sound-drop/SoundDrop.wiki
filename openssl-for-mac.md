@@ -6,10 +6,11 @@ Mickde-MacBook-Pro:build micklin$ cmake ..
 -- Could NOT find ARGP (missing:  ARGP_LIBRARIES ARGP_INCLUDE_DIR) 
 -- Could NOT find Doxygen (missing:  DOXYGEN_EXECUTABLE) 
 ```
-### Sol
+### Solution
 ```java
 brew install --force openssl
 brew link --force openssl # get the openssl root path here 
 echo 'export OPENSSL_ROOT_DIR="/usr/local/opt/openssl"' >> ~/.bash_profile
 source ~/.bash_profile
+cmake ..
 ```
