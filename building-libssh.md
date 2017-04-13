@@ -1,7 +1,7 @@
 ### Clone libssh GitHub Repo into lib directory
-'''
+```
 git clone https://git.libssh.org/projects/libssh.git libssh
-'''
+```
 
 ### Make build directory in libssh directory and go into it
 mkdir build
