@@ -1,5 +1,5 @@
 ```java
-./send_ip micklin test.txt 
+micklin$./send_ip micklin test.txt 
 192.168.1.120
 INFO: Initializing SoundDrop...
 INFO: Building transmission...
