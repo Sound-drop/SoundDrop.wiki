@@ -1,3 +1,4 @@
+### Sender
 ```java
 micklin$./send_ip micklin test.txt 
 192.168.1.120
@@ -25,6 +26,8 @@ INFO: Sending transmission...
 INFO: Done! Exiting...
 
 ```
+
+### Receiver
 ```java
 micklin$ ./sound
 patest_record.c modify make Example
